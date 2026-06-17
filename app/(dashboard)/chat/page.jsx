@@ -1,10 +1,15 @@
+import Chat from '@/components/Chat'
+import { dehydrate, HydrationBoundary, QueryClient } from '@tanstack/react-query'
 import React from 'react'
 
-const Chat = props => {
+const ChatPage = props => {
+  const queryClient = new QueryClient()
   return (
-    <div>Chat</div>
+    <HydrationBoundary state = {dehydrate(queryClient)}>
+      <Chat />
+    </HydrationBoundary>
   )
 }
 
 
-export default Chat
+export default ChatPage
