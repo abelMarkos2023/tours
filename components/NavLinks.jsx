@@ -10,7 +10,7 @@ const links = [
         label:"tours"
     },
     {
-        href:"/tours-new",
+        href:"/tours/new-tour",
         label:"new tour"
     },
     {
